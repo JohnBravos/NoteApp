@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Note App</title>
+  <link rel="stylesheet" href="./index.css">
+</head>
+<body>
+  <div class="container">
+    <!-- Header -->
+    <header>
+      <h1>📝 My Notes</h1>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+      <!-- Sidebar with note list -->
+      <aside class="sidebar">
+        <div class="sidebar-header">
+          <button id="newNoteBtn" class="btn-primary">+ New Note</button>
+        </div>
+        <div id="noteList" class="note-list">
+          <!-- Notes will be dynamically added here -->
+        </div>
+      </aside>
+
+      <!-- Note Editor -->
+      <section class="editor">
+        <div id="noteEditor" class="note-editor">
+          <input id="noteTitle" type="text" class="note-title" placeholder="Note title...">
+          <textarea id="noteContent" class="note-content" placeholder="Write your note here..."></textarea>
+          <div class="editor-buttons">
+            <button id="saveNote" class="btn-primary">Save</button>
+            <button id="deleteNote" class="btn-danger">Delete</button>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="./main.js"></script>
+</body>
+</html>
